@@ -235,7 +235,7 @@ Panel {
     id: lastImWriteProc
   }
 
-  IpcHandler {
+  ShellIpc {
     target: "unseencurtain.languages"
 
     function open(): void { root.open() }
